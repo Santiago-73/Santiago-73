@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Santiago 👋
 
-<!--
-**Santiago-73/Santiago-73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Robotics & automation engineering student — I like building systems that **perceive, plan and move**, from simulation to real hardware.
 
-Here are some ideas to get you started:
+- 🔭 Studying **Electronics, Robotics & Mechatronics Engineering (GIERM)** at the University of Málaga
+- 🌍 **2026–27:** exchange + industrial engineering double degree at the **University of Skövde** (Sweden)
+- 🎯 Focused on **robotics, industrial automation, perception & AI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools I work with
+`ROS 2` · `Gazebo` · `MoveIt 2` · `Python` · `OpenCV` · `MATLAB`
+
+### 📌 Featured project
+**[Vision-Guided Robotic Kitting Cell →](https://github.com/Santiago-73/ROS2_proyect)**
+A simulated pick-and-place cell built with ROS 2, Gazebo and MoveIt 2: an overhead RGB-D camera detects parts and computes their 3D pose so a UR5e arm can pick them.
+
+### 📫 Get in touch
+- ✉️ Email: sanespi012@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/santiago-espinosa-garcía-24b443305
+
