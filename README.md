@@ -7,7 +7,7 @@ Robotics & automation engineering student — I like building systems that **per
 -  Focused on **robotics, industrial automation, perception & AI**
 
 ###  Tools I work with
-`ROS 2` · `Gazebo` · `MoveIt 2` · `Python` · `OpenCV` · `MATLAB`
+`ROS 2` · `Gazebo` · `C++` · `Python` · `MATLAB`
 
 ###  Featured project
 **[Vision-Guided Robotic Kitting Cell →](https://github.com/Santiago-73/ROS2_proyect)**
