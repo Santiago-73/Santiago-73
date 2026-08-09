@@ -1,6 +1,6 @@
 # Hi, I'm Santiago 
 
-Robotics & automation engineering student — I like building systems that **perceive, plan and move**, from simulation to real hardware.
+Robotics & automation engineering student. I like building systems that **perceive, plan and move**, from simulation to real hardware.
 
 -  Studying **Electronics, Robotics & Mechatronics Engineering (GIERM)** at the University of Málaga
 -  **2026–27:** exchange + industrial engineering double degree at the **University of Skövde** (Sweden)
