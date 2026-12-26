@@ -4,6 +4,8 @@ I study Electronics, Robotics and Mechatronics Engineering at the University of 
 
 I like the software side of robots: how they see, decide and move.
 
+Looking for summer 2027 work in robotics or automation, in Sweden or Spain.
+
 ## Things I've built
 
 **[hand-teleop](https://github.com/Santiago-73/hand-teleop)**: I move my hand in front of a webcam and a simulated Panda arm follows it. Making a fist pauses the arm, pinching closes the gripper. ROS 2, MoveIt Servo, MediaPipe.
