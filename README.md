@@ -1,19 +1,15 @@
-# Hi, I'm Santiago 
+# Hi, I'm Santiago
 
-Robotics & automation engineering student. I like building systems that **perceive, plan and move**, from simulation to real hardware.
+I study Electronics, Robotics and Mechatronics Engineering at the University of Málaga. This year I'm in Sweden, at the University of Skövde, doing the Industrial Engineering half of a double degree.
 
--  Studying **Electronics, Robotics & Mechatronics Engineering (GIERM)** at the University of Málaga
--  **2026–27:** exchange + industrial engineering double degree at the **University of Skövde** (Sweden)
--  Focused on **robotics, industrial automation, perception & AI**
+I like the software side of robots: how they see, decide and move.
 
-###  Tools I work with
-`ROS 2` · `Gazebo` · `C++` · `Python` · `MATLAB`
+## Things I've built
 
-###  Featured project
-**[Vision-Guided Robotic Kitting Cell →](https://github.com/Santiago-73/ROS2_proyect)**
-A simulated pick-and-place cell built with ROS 2, Gazebo and MoveIt 2: an overhead RGB-D camera detects parts and computes their 3D pose so a UR5e arm can pick them.
+**[hand-teleop](https://github.com/Santiago-73/hand-teleop)**: I move my hand in front of a webcam and a simulated Panda arm follows it. Making a fist pauses the arm, pinching closes the gripper. ROS 2, MoveIt Servo, MediaPipe.
 
-###  Get in touch
--  Email: sanespi012@gmail.com
--  LinkedIn: www.linkedin.com/in/santiago-espinosa-garcía-24b443305
+**[Vision-guided kitting cell](https://github.com/Santiago-73/Vision-guided-kitting-cell)**: a simulated UR5e finds parts with a depth camera and moves above the colour you ask for. It doesn't pick them up yet. ROS 2, Gazebo, MoveIt 2, OpenCV.
 
+**[Palletizing cell](https://github.com/Santiago-73/robotstudio-palletizing-cell)**: an ABB IRB 4600 stacking two products in RobotStudio, written in RAPID. Course project with Miquel López Forner.
+
+[Portfolio](https://santiago-73.github.io) · [LinkedIn](https://www.linkedin.com/in/santiago-espinosa-garc%C3%ADa-24b443305/) · sanespi012@gmail.com
